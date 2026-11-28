@@ -17,3 +17,9 @@ Esta receita tem 5 ingredientes
 3 - tablet de chocolate preto 
 4 - 500 gr açucar
 5 - fermento
+
+
+
+Forma de cozinhar:
+Ligar forno, a 180 graus
+Depois olear a forma 
