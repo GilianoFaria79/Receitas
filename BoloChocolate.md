@@ -11,3 +11,9 @@ Branch 1 - Alteração da receita
 # Nova Brunch 3 - nova receita de chocolate
 
 Esta receita tem 5 ingredientes
+
+1 - 500 gt Farinha 
+2 - 6 Ovos 
+3 - tablet de chocolate preto 
+4 - 500 gr açucar
+5 - fermento
