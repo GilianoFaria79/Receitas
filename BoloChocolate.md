@@ -29,3 +29,6 @@ Depois olear a forma
 # nova brunch 05/12/2026
 
 2 ponto alteração do ficheiro.
+
+
+Esta Receita esta concluida.
