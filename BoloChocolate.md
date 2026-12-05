@@ -12,9 +12,9 @@ Branch 1 - Alteração da receita
 
 Esta receita tem 5 ingredientes
 
-1 - 500 gt Farinha 
-2 - 6 Ovos 
-3 - tablet de chocolate preto 
+1 - 500 gt Farinha
+2 - 6 Ovos
+3 - tablet de chocolate preto
 4 - 500 gr açucar
 5 - fermento
 
@@ -22,7 +22,7 @@ Esta receita tem 5 ingredientes
 
 Forma de cozinhar:
 Ligar forno, a 180 graus
-Depois olear a forma 
+Depois olear a forma
 
 
 
@@ -31,4 +31,14 @@ Depois olear a forma
 2 ponto alteração do ficheiro.
 
 
+
 Esta Receita esta concluida.
+
+
+
+
+
+
+
+\### Aqui o João leva ao forno!!!!!
+
