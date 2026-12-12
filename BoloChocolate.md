@@ -45,14 +45,7 @@ Esta Receita esta concluida.
 
 
 
-
-
-
-
-
-
-
-
-
 \*\*\* Vamos ver AGORA
 
+12-12-2026
+Tetes Conflito -1
